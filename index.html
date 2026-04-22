@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>R3. Formulario HTML y CSS</title>
+</head>
+
+<body>
+    <div class="contenedor fondo-alice caja-sombra">
+        <h1 id="titulo">Registro de la persona usuaria:</h1>
+        <form>
+            <div class="caja datosPersonales caja-sombra">
+                <div class="entradas">
+                    <label for="nombre">Nombre:</label>
+                    <input name="nombreUsuario" type="text" id="nombre" placeholder="Ej. Pepe..">
+                </div>
+                <div class="entradas">
+                    <label for="apellido">Apellido:</label>
+                    <input name="apellido" type="text" id="apellido" placeholder="Ej. Pérez">
+                </div>
+                <div class="entradas">
+                    <label for="email">Correo electrónico:</label>
+                    <input name="email" type="email" id="email" placeholder="Ej. pepeperez1234@correo.com">
+                </div>
+                <div class="entradas">
+                    <label for="contrasena">Contraseña:</label>
+                    <input type="password" name="contrasena" id="contrasena" placeholder="Ej. $Contrasenasegura123">
+                </div>
+            </div>
+            <div class="caja texto caja-sombra font-mozilla">
+                <label for="presentacion">Presentación:</label>
+                <textarea name="presentacion" id="presentacion" placeholder="Escribe una introducción sobre ti..."></textarea>
+            </div>
+            <div class="caja casillas caja-sombra font-mozilla">
+                <span>Marque sus intereses:</span>
+                <div class="casilla">
+                    <input type="checkbox" name="tecnologia" id="tecnologia">
+                    <label for="tecnologia">Tecnología</label>
+                </div>
+                <div class="casilla">
+                    <input type="checkbox" name="arte" id="arte">
+                    <label for="arte">Arte</label>
+                </div>
+                <div class="casilla">
+                    <input type="checkbox" name="deporte" id="deporte">
+                    <label for="deporte">Deporte</label>
+                </div>
+                <div class="casilla">
+                    <input type="checkbox" name="finanzas" id="finanzas">
+                    <label for="finanzas">Finanzas</label>
+                </div>
+                <div class="casilla">
+                    <input type="checkbox" name="investigacion" id="investigacion">
+                    <label for="investigacion">Investigación</label>
+                </div>
+                <div class="casilla">
+                    <input type="checkbox" name="otros" id="otros">
+                    <label for="otros">Otros</label>
+                </div>
+            </div>
+            <input id="botonEnviar" class="font-mozilla caja-sombra" type="submit" value="Enviar formulario">
+        </form>
+    </div>
+</body>
+
+</html>
